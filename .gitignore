@@ -1,0 +1,14 @@
+# Archivos de usuario
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Carpetas de VS
+.vs/
+bin/
+obj/
+
+# Archivos temporales
+*.log
+*.vsidx

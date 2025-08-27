@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "proyecto-crud.client", "proyecto-crud.client\proyecto-crud.client.esproj", "{0CDF5566-3093-678C-254B-41CE9C27EFF2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Proyecto-CRUD.Server", "Proyecto-CRUD.Server\Proyecto-CRUD.Server.csproj", "{93BF53E9-BEF9-440C-A8DB-3C85FE37497A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0CDF5566-3093-678C-254B-41CE9C27EFF2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0CDF5566-3093-678C-254B-41CE9C27EFF2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0CDF5566-3093-678C-254B-41CE9C27EFF2}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{0CDF5566-3093-678C-254B-41CE9C27EFF2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0CDF5566-3093-678C-254B-41CE9C27EFF2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0CDF5566-3093-678C-254B-41CE9C27EFF2}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{93BF53E9-BEF9-440C-A8DB-3C85FE37497A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{93BF53E9-BEF9-440C-A8DB-3C85FE37497A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{93BF53E9-BEF9-440C-A8DB-3C85FE37497A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{93BF53E9-BEF9-440C-A8DB-3C85FE37497A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1467CE52-B1DF-42F4-8BB4-CF12FE2ECF45}
+	EndGlobalSection
+EndGlobal
